@@ -1,0 +1,47 @@
+/* Highlight style for the selected element */
+.element-selector-active-highlight {
+  outline: 2px solid #ff0000 !important;
+  background-color: rgba(255, 0, 0, 0.05) !important;
+  cursor: crosshair !important;
+}
+
+/* Info label style */
+#element-selector-label {
+  position: fixed;
+  z-index: 1000000;
+  background-color: #ff0000;
+  color: white;
+  padding: 2px 6px;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 12px;
+  border-radius: 2px;
+  pointer-events: none;
+  white-space: nowrap;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transform: translateY(-100%);
+  margin-top: -2px;
+  display: none; /* 默认隐藏 */
+}
+
+/* Toast notification style */
+#element-selector-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  z-index: 999999;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  pointer-events: none; /* Allow clicking through */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+#element-selector-toast.show {
+  opacity: 1;
+}
